@@ -1,0 +1,8 @@
+# Personal Configuration File
+config.h
+
+# Compiled outputs
+*.ino.hex
+*.ino.bin
+*.ini
+build/
